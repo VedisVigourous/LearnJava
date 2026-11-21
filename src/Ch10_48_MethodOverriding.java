@@ -41,6 +41,29 @@ public class Ch10_48_MethodOverriding {
            in inherited class it can be done , and this is known as Method Overriding.
            Ex. Here , creating another secondMethod() but it prints Second method of second class  */
 
+        /* Upcasting ?
+           - It is the practice of determining which method will be called if a method is overridden!
+
+           Example
+           class Animal { void sound() sout("Sound made"); }
+
+           class Dog extends Animal {
+               @Override
+               void sound() {
+                   sout("Bark!");
+               }
+           }
+
+           psvm() {
+               Animal obj = new Dog();
+               obj.sound();    -> Returns Bark
+           }
+
+           ============================================
+           Hence, which object will be called is determined by the type of object made [ new Dog() ]
+           & not the reference type [Animal obj ]
+           ============================================    */
+
         /* Difference between Method Overloading and Method Overriding?
         Ans: In Method Overloading same method has different arguments in Same Class.
              Whereas in , Method Overriding , method with same name and same arguments serves for different classes. */
