@@ -77,5 +77,30 @@ public class Ch10_48_MethodOverriding {
            4. Datatype must be same.
          */
 
+
+        /* ==============
+           FINAL KEYWORD
+           ==============
+           -> Final methods are not allowed to get overridden!
+           -> If a class is made final all the methods of it are final by default!
+           -> Gives a performance boost as it is the method which will be called as it is & no need of compiler to think
+              if it has to do DynamicMethodDispatch or not!
+
+           CONCEPT OF EARLY BINDING
+           -> Connecting of a method to call its implementation
+           -> If it occurs at compile time it is known as early binding
+           -> Final, static & private is where it applies!
+
+           CONCEPT OF LATE BINDING
+           -> When methods implementation is decided at the runtime
+           -> DynamicMethodDispatch is done here!       */
+
+
+        /* =========================================================================================
+            NOTE: STATIC methods are not overridden! as the method is linked to the parent class
+                  will always be called no matter which class's object is made!
+
+            " Overriding depends on object and Static doesn't, hence static cannot be overridden! "
+           =========================================================================================   */
     }
 }
