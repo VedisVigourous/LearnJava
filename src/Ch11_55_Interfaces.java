@@ -12,8 +12,18 @@ public class Ch11_55_Interfaces {
     
     static interface Lights{
         public void brakeLight();
+
+        /* Note: A static interface method is bound to the interface and cannot be overridden
+                 - Hence, must always have a body!          */
+        static void rightIndicator(){
+            System.out.println("Right Indication....");
+        }
+
+        static void leftIndicator(){
+            System.out.println("Left Indication....");
+        }
     }
-    
+
     // Note - interface's methods must be public while using in a class to avoid error
     
     static class Honda implements Bike , Lights{
@@ -55,6 +65,11 @@ public class Ch11_55_Interfaces {
         bike1.speedUp(10);
         bike1.speedDown(3);
         bike1.brakeLight();
+
+
+        // Static interface methods calling!
+        Lights.leftIndicator();
+        Lights.rightIndicator();
         
         // Note - Properties of a Interfaces are non - manipulative that is cannot be changed after/
         
