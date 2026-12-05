@@ -5,6 +5,10 @@ public class Ch11_54_AbstractClass {
         abstract public void Greet();
         // Note : This abstract class just act as a heading for inherited class that lets all of them use it's abstract method 
         //        to override however they want.
+
+        static void name(String name){
+            System.out.println("Name is: " + name);
+        }
     }
     
     static class English extends Basic{
@@ -54,7 +58,11 @@ public class Ch11_54_AbstractClass {
         
         Hindi greetHin = new Hindi();
         greetHin.Greet();
-        
+
+
+        System.out.println();
+
+        Basic.name("Vedant");
     }
 }
 
@@ -66,3 +74,10 @@ public class Ch11_54_AbstractClass {
       a. Either the inherited class must be an abstract class or,
       b. It must have an @Overridden abstract method from the abstract class.
  */
+
+
+
+
+/* Note: We have to declare a class abstract if it contains an abstract method
+         - But an abstract class can have a static method! as it will be called out by classname
+         - And no need of making an object for it! */
