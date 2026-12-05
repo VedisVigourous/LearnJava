@@ -34,6 +34,27 @@ public class Ch11_58_InheritanceInInterfaces {
             System.out.println("BT paired to: " + pairer);
         }
     }
+
+
+
+    // ==========================
+
+    /* Nested Interfaces! */
+
+    class Check {
+
+        public interface Int {
+            public boolean isEven(int num);
+        }
+    }
+
+    static class CheckChild implements Check.Int {
+        @Override
+        public boolean isEven(int num) {
+            boolean result = (num % 2 == 0);
+            return result;
+        }
+    }
         
     public static void main(String[] args) {
         
@@ -45,6 +66,12 @@ public class Ch11_58_InheritanceInInterfaces {
         homeTheatre.USB();
         homeTheatre.Bluetooth("Nokia Lumia");
         homeTheatre.DolbyAtmos();
+
+
+        // Nested Class usage
+
+        CheckChild obj = new CheckChild();
+        System.out.println(obj.isEven(4));
     }
     
 }
