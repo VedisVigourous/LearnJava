@@ -2,16 +2,19 @@
 public class Ch11_55_Interfaces {
     
     static interface Bike{ // Two methods are being used in this interface that is you need to use each of them
-        int A = 1308; // Can hold properies too.
+        int A = 1308; // Can hold properties too.
         void speedUp(int Acc); 
         void speedDown(int Dec);
     }
+
+    /* Note: Variables in interfaces are always final
+             Reason: Since, interfaces require the variable to be always initialized hence it make them final */
     
     static interface Lights{
         public void brakeLight();
     }
     
-    // Note - interface's methods must be public whike using in a class to avoid error
+    // Note - interface's methods must be public while using in a class to avoid error
     
     static class Honda implements Bike , Lights{
         int speed = 60;
