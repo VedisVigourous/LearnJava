@@ -1,4 +1,4 @@
-package AdvancedJava;
+package AdvancedJava.JavaGenerics;
 
 import java.util.ArrayList;
 
@@ -56,7 +56,7 @@ class MyGenericClass2<Val1 , Val2>{
     }
 }
 
-public class AdvJava_21_JavaGenerics {
+public class JG01_GenericsBasics {
     public static void main(String[] args) {
         System.out.println();
 
