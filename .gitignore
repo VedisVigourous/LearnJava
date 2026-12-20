@@ -32,3 +32,5 @@ bin/
 /src/Basic_Java_Practice/
 
 .gitignore
+
+/src/Personal/

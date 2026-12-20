@@ -2,7 +2,7 @@ package AdvancedJava.JavaGenerics;
 
 import java.util.Arrays;
 
-class SelfArrayList <Self> {
+class SelfArrayList <Self extends Number> {
     private Object [] data;
     /* When using Generics, we cannot initialize the array with a dedicated primitive type!
        * And, generic name given itself is not a type
@@ -68,15 +68,23 @@ class SelfArrayList <Self> {
 }
 public class JG02_CustomArrayList {
     public static void main(String[] args) {
-        SelfArrayList<String> list = new SelfArrayList<>();
-        list.add("10");
-        list.add("Vedant");
-        list.add("How");
-        list.add("Are");
+        SelfArrayList<Integer> list = new SelfArrayList<>();
+        list.add(10);
+        list.add(150);
+        list.add(20);
+        list.add(30);
+        list.add(50);
         list.remove();
-        list.add("r u?");
 
         System.out.println(list.toString());
+
+        SelfArrayList<Number> list2 = new SelfArrayList<>();
+        list2.add(10);
+        list2.add(10f); // Float as a Number
+        list2.add(10d); // Double as a Number
+
+        System.out.println(list2.toString());
+
 
 
 
@@ -87,10 +95,15 @@ public class JG02_CustomArrayList {
             - Original ArrayList by java also works on this!
             ======================================   */
 
-        /* =======================================
-            Java Generics allow us to provide a parameterised type of data!
+        /* Java Generics allow us to provide a parameterised type of data!  */
+
+        /* =========================
+            BOUNDED TYPE PARAMETERS
+           =========================
+
+           SelfArrayList<Self extends Number> declares a type parameter named Self
+           and restricts it to Number or one of its subclasses (such as Integer,
+           Float, or Double). This is not a wildcard; wildcards use '?'.
          */
-
-
     }
 }
